@@ -1,10 +1,7 @@
 import Link from "next/link";
 import { US_STATES, stateToSlug } from "@/lib/states";
-import { getStateSlugs } from "@/lib/data";
 
 export default function Footer() {
-  const stateSlugsWithData = getStateSlugs();
-
   return (
     <footer className="border-t border-teal-200/60 bg-slate-50">
       <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
@@ -21,7 +18,6 @@ export default function Footer() {
           <ul className="flex flex-col gap-1">
             {US_STATES.map((stateName) => {
               const slug = stateToSlug(stateName);
-              const hasData = stateSlugsWithData.includes(slug);
               return (
                 <li key={slug} className="flex flex-col gap-0.5">
                   <Link
@@ -35,6 +31,12 @@ export default function Footer() {
             })}
           </ul>
           <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1 pt-4 border-t border-slate-200">
+            <Link
+              href="/claim"
+              className="font-medium text-teal-700 hover:underline"
+            >
+              Add or Edit Your Listing
+            </Link>
             <Link
               href="/advertise"
               className="font-medium text-teal-700 hover:underline"
