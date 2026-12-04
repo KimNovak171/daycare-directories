@@ -175,7 +175,7 @@ export default async function CanadaProvincePage({
             Top Picks in {provinceName}
           </h2>
           <p className="text-sm text-slate-600">
-            Featured facilities in {provinceName} — verified listings with priority placement.
+            Featured facilities in {provinceName} — listings with priority placement.
           </p>
           <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {featuredFacilities.map((f) => (

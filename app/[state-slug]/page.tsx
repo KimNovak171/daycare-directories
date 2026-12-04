@@ -175,7 +175,7 @@ export default async function StatePage({
             Top Picks in {stateName}
           </h2>
           <p className="text-sm text-slate-600">
-            Featured facilities in {stateName} — verified listings with priority placement.
+            Featured facilities in {stateName} — listings with priority placement.
           </p>
           <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {featuredFacilities.map((f) => (
