@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { US_STATES, stateToSlug } from "@/lib/states";
-import { getStateSlugs, getCitiesForState } from "@/lib/data";
+import { getStateSlugs } from "@/lib/data";
 
 export default function Footer() {
   const stateSlugsWithData = getStateSlugs();
@@ -17,12 +17,11 @@ export default function Footer() {
           </p>
         </div>
         <nav className="flex flex-col flex-wrap gap-y-4 text-sm">
-          <h3 className="font-heading font-semibold text-slate-800">USA — States & Cities</h3>
+          <h3 className="font-heading font-semibold text-slate-800">USA — States</h3>
           <ul className="flex flex-col gap-1">
             {US_STATES.map((stateName) => {
               const slug = stateToSlug(stateName);
               const hasData = stateSlugsWithData.includes(slug);
-              const cities = hasData ? getCitiesForState(slug) : [];
               return (
                 <li key={slug} className="flex flex-col gap-0.5">
                   <Link
@@ -31,23 +30,6 @@ export default function Footer() {
                   >
                     {stateName}
                   </Link>
-                  {cities.length > 0 && (
-                    <ul className="ml-4 flex flex-wrap gap-x-1 gap-y-0.5">
-                      {cities.map((city, i) => (
-                        <li key={city.slug} className="inline">
-                          <Link
-                            href={`/${slug}/${city.slug}`}
-                            className="text-slate-600 hover:text-teal-600 hover:underline"
-                          >
-                            {city.name}
-                          </Link>
-                          {i < cities.length - 1 ? (
-                            <span className="text-slate-400"> · </span>
-                          ) : null}
-                        </li>
-                      ))}
-                    </ul>
-                  )}
                 </li>
               );
             })}
