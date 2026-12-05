@@ -154,7 +154,7 @@
     "recommended": false
   },
   {
-    "name": "A Child\u2019s First Steps Child Care Centre",
+    "name": "A Child’s First Steps Child Care Centre",
     "care_type": "Day care center",
     "address": "633329 ON-10, Mono, ON L9W 5P2",
     "city": "Mono",
@@ -574,7 +574,7 @@
     "recommended": false
   },
   {
-    "name": "Upper Canada Child Care at St. Andr\u00e9 Bessette CS",
+    "name": "Upper Canada Child Care at St. André Bessette CS",
     "care_type": "Day care center",
     "address": "1435 McMaster Avenue, Innisfil, ON L0L 1W0",
     "city": "Innisfil",
@@ -966,7 +966,7 @@
     "recommended": true
   },
   {
-    "name": "Parkview Children\u2019s Centre",
+    "name": "Parkview Children’s Centre",
     "care_type": "Child care agency",
     "address": "815 Kennedy Cir, Milton, ON L9T 2X5",
     "city": "Milton",
@@ -1554,7 +1554,7 @@
     "recommended": true
   },
   {
-    "name": "Pearl\u2019s Little Cupcakes Home Daycare",
+    "name": "Pearl’s Little Cupcakes Home Daycare",
     "care_type": "Day care center",
     "address": "Overstone Rd, Georgetown, ON L7G 0M9",
     "city": "Georgetown",
@@ -2422,7 +2422,7 @@
     "recommended": true
   },
   {
-    "name": "JINGBAO\u2122 Bilingual Montessori School - Toronto Downtown",
+    "name": "JINGBAO™ Bilingual Montessori School - Toronto Downtown",
     "care_type": "Nursery school",
     "address": "96 Denison Ave, Toronto, ON M5T 1E4",
     "city": "Toronto",
@@ -2593,7 +2593,7 @@
     "name": "St Theresa Day Care Centre Of Carmalite Missionary Sisters",
     "care_type": "Day care center",
     "address": "1196 Wilson Ave, North York, ON M3M 1H3",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -3069,7 +3069,7 @@
     "name": "St. Alphonsus Child Care Center",
     "care_type": "Child care agency",
     "address": "540 St Clair Ave W #536, York, ON M6C 1A4",
-    "city": "CA",
+    "city": "York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -3153,7 +3153,7 @@
     "name": "The Learning Nest Academy - Junction",
     "care_type": "Day care center",
     "address": "51 Vine Ave, Old Toronto, ON M6P 1V6",
-    "city": "CA",
+    "city": "Toronto",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -3643,7 +3643,7 @@
     "name": "St Fidelis Early Learning Centre",
     "care_type": "Day care center",
     "address": "9 Bannerman St, North York, ON M6L 2S5",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -3755,7 +3755,7 @@
     "name": "Humewood Day Care Centre",
     "care_type": "Day care center",
     "address": "15 Cherrywood Ave, York, ON M6C 2X4",
-    "city": "CA",
+    "city": "York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -4035,7 +4035,7 @@
     "name": "Maplewood Before & After Care Program Inc",
     "care_type": "Day care center",
     "address": "15 Cherrywood Ave, York, ON M6C 2X4",
-    "city": "CA",
+    "city": "York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -4441,7 +4441,7 @@
     "name": "Lansing Co-Operative Nursery School",
     "care_type": "Preschool",
     "address": "80 Church Ave, North York, ON M2N 4G1",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -4679,7 +4679,7 @@
     "name": "Petite Luminaries Childcare",
     "care_type": "Day care center",
     "address": "155 Gordon Baker Rd Suite 112, North York, ON M2H 3N5",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -4763,7 +4763,7 @@
     "name": "Lady Bug Daycare",
     "care_type": "Day care center",
     "address": "400 Burnhamthorpe Rd, Etobicoke, ON M9B 2A8",
-    "city": "CA",
+    "city": "Etobicoke",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -4956,7 +4956,7 @@
     "recommended": true
   },
   {
-    "name": "Centre \u00c9ducatif Providence",
+    "name": "Centre Éducatif Providence",
     "care_type": "Kindergarten",
     "address": "998 Frances St, Ottawa, ON K1K 3L5",
     "city": "Ottawa",
@@ -5392,8 +5392,8 @@
   {
     "name": "The Little School Day Care Centre",
     "care_type": "Day care center",
-    "address": "850 Taylor Creek Dr, Orl\u00e9ans, ON K4A 0Z9",
-    "city": "Orl\u00e9ans",
+    "address": "850 Taylor Creek Dr, Orléans, ON K4A 0Z9",
+    "city": "Orléans",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -5404,7 +5404,7 @@
     "recommended": true
   },
   {
-    "name": "Children\u2019s Village of Ottawa Carleton",
+    "name": "Children’s Village of Ottawa Carleton",
     "care_type": "Child care agency",
     "address": "333 Churchill Ave N, Ottawa, ON K1Z 5B8",
     "city": "Ottawa",
@@ -5418,7 +5418,7 @@
     "recommended": true
   },
   {
-    "name": "Centretown Parents\u2019 Daycare Inc",
+    "name": "Centretown Parents’ Daycare Inc",
     "care_type": "Day care center",
     "address": "376 Gloucester Street, 94 James St, Ottawa, ON K1R 5E8",
     "city": "Ottawa",
@@ -5588,8 +5588,8 @@
   {
     "name": "The Orleans Preschool",
     "care_type": "Preschool",
-    "address": "1490 Youville Dr Located in a separate building behind the Bob Macquarie Rec Center, Orl\u00e9ans, ON K1C 2X8",
-    "city": "Orl\u00e9ans",
+    "address": "1490 Youville Dr Located in a separate building behind the Bob Macquarie Rec Center, Orléans, ON K1C 2X8",
+    "city": "Orléans",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -5614,7 +5614,7 @@
     "recommended": true
   },
   {
-    "name": "Andrew Fleck Children's Services - Mooney\u2019s Bay Intergenerational Early Learning Centre",
+    "name": "Andrew Fleck Children's Services - Mooney’s Bay Intergenerational Early Learning Centre",
     "care_type": "Preschool",
     "address": "2826 Springland Dr, Ottawa, ON K1V 9S7",
     "city": "Ottawa",
@@ -5712,7 +5712,7 @@
     "recommended": true
   },
   {
-    "name": "La Petite \u00c9cole (LPE)",
+    "name": "La Petite École (LPE)",
     "care_type": "Bilingual preschool",
     "address": "130 Kennedy Ave, Toronto, ON M6S 2X9",
     "city": "Toronto",
@@ -5757,7 +5757,7 @@
     "name": "The Willows Collective Preschool",
     "care_type": "Preschool",
     "address": "293 Arlington Ave, York, ON M6C 2Z8",
-    "city": "CA",
+    "city": "York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -6023,7 +6023,7 @@
     "name": "Kids & Company Stockyards",
     "care_type": "Day care center",
     "address": "100 Weston Rd, Old Toronto, ON M6N 5H4",
-    "city": "CA",
+    "city": "Toronto",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -6149,7 +6149,7 @@
     "name": "Fairbank Memorial Daycare Centre",
     "care_type": "Day care center",
     "address": "555 Harvie Ave, York, ON M6E 4M2",
-    "city": "CA",
+    "city": "York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -6314,7 +6314,7 @@
     "recommended": true
   },
   {
-    "name": "Busy Bee home daycare\ud83d\udc1d",
+    "name": "Busy Bee home daycare🐝",
     "care_type": "Day care center",
     "address": "196 Lauder Ave, Toronto, ON M6E 3H4",
     "city": "Toronto",
@@ -8120,7 +8120,7 @@
     "recommended": true
   },
   {
-    "name": "Garderie Cercle De L'Amiti\u00e9",
+    "name": "Garderie Cercle De L'Amitié",
     "care_type": "Day care center",
     "address": "375 Centre St N #4N, Brampton, ON L6V 4N4",
     "city": "Brampton",
@@ -8862,7 +8862,7 @@
     "recommended": false
   },
   {
-    "name": "Arooj\u2019s Home Daycare By YMCA (Licensed)",
+    "name": "Arooj’s Home Daycare By YMCA (Licensed)",
     "care_type": "Day care center",
     "address": "14 Mincing Trl, Brampton, ON L7A 4T6",
     "city": "Brampton",
@@ -9436,7 +9436,7 @@
     "recommended": true
   },
   {
-    "name": "Li\u2019l Ninjas childcare",
+    "name": "Li’l Ninjas childcare",
     "care_type": "Preschool",
     "address": "407 Charlton Ave W, Hamilton, ON L8P 2E6",
     "city": "Hamilton",
@@ -10024,7 +10024,7 @@
     "recommended": true
   },
   {
-    "name": "London Children\u2019s Academy",
+    "name": "London Children’s Academy",
     "care_type": "Child care agency",
     "address": "819 Shelborne St, London, ON N5Z 5A8",
     "city": "London",
@@ -10447,7 +10447,7 @@
     "name": "Rec Room Child Care - Royal York",
     "care_type": "Day care center",
     "address": "255 Royal York Rd, Etobicoke, ON M8V 2V8",
-    "city": "CA",
+    "city": "Etobicoke",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -10685,7 +10685,7 @@
     "name": "Mount Dennis Early Learning and Child Care Centre",
     "care_type": "Day care center",
     "address": "1234 Weston Rd, York, ON M6M 4P8",
-    "city": "CA",
+    "city": "York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -10741,7 +10741,7 @@
     "name": "Roseland Day Care Centre",
     "care_type": "Day care center",
     "address": "990 Jane St, York, ON M6N 4E2",
-    "city": "CA",
+    "city": "York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -10951,7 +10951,7 @@
     "name": "Dennis Avenue Child Care Centre",
     "care_type": "Day care center",
     "address": "17 Dennis Ave, York, ON M6N 2T7",
-    "city": "CA",
+    "city": "York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -11021,7 +11021,7 @@
     "name": "Etobicoke St. Leo's YMCA Child Care Centre",
     "care_type": "Child care agency",
     "address": "271 Royal York Rd, Etobicoke, ON M8V 2V8",
-    "city": "CA",
+    "city": "Etobicoke",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -11032,7 +11032,7 @@
     "recommended": false
   },
   {
-    "name": "Le Jardin De Moli\u00e8re,",
+    "name": "Le Jardin De Molière,",
     "care_type": "Day care center",
     "address": "3029 Lake Shore Blvd W 2nd Floor, Etobicoke, ON M8V 1K5",
     "city": "Etobicoke",
@@ -11273,7 +11273,7 @@
     "name": "Daystrom Child Care Centre",
     "care_type": "Day care center",
     "address": "25 Daystrom Dr, North York, ON M9M 2K8",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -11329,7 +11329,7 @@
     "name": "Gateway Day Care Centre",
     "care_type": "Day care center",
     "address": "100 Leeward Glenway, North York, ON M3C 2Z1",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -11622,7 +11622,7 @@
   {
     "name": "Manor Park Child Care Centre",
     "care_type": "Preschool",
-    "address": "1805 Gasp\u00e9 Ave, Ottawa, ON K1K 0A4",
+    "address": "1805 Gaspé Ave, Ottawa, ON K1K 0A4",
     "city": "Ottawa",
     "province": "Ontario",
     "province_code": "ON",
@@ -11830,9 +11830,9 @@
     "recommended": true
   },
   {
-    "name": "Andrew Fleck Children's Services - Centre \u00e9ducatif Sunflower Child Care Centre",
+    "name": "Andrew Fleck Children's Services - Centre éducatif Sunflower Child Care Centre",
     "care_type": "Day care center",
-    "address": "700 Montr\u00e9al Rd, Ottawa, ON K1A 0P7",
+    "address": "700 Montréal Rd, Ottawa, ON K1A 0P7",
     "city": "Ottawa",
     "province": "Ontario",
     "province_code": "ON",
@@ -11886,7 +11886,7 @@
     "recommended": true
   },
   {
-    "name": "Centre \u00e9ducatif les Petites Frimousses/Image",
+    "name": "Centre éducatif les Petites Frimousses/Image",
     "care_type": "Day care center",
     "address": "134 Genest St, Ottawa, ON K1L 7Y8",
     "city": "Ottawa",
@@ -12068,7 +12068,7 @@
     "recommended": true
   },
   {
-    "name": "Service \u00e0 l'enfance Aladin Childcare Services Inc",
+    "name": "Service à l'enfance Aladin Childcare Services Inc",
     "care_type": "Day care center",
     "address": "ch, 2240 Russell Rd, Ottawa, ON K1G 1C7",
     "city": "Ottawa",
@@ -12112,7 +12112,7 @@
   {
     "name": "CPVCSAP: Vanier Co-Operative Childcare Centre",
     "care_type": "Day care center",
-    "address": "236 L\u00e9vis Ave, Vanier, ON K1L 7H4",
+    "address": "236 Lévis Ave, Vanier, ON K1L 7H4",
     "city": "Vanier",
     "province": "Ontario",
     "province_code": "ON",
@@ -12182,8 +12182,8 @@
   {
     "name": "Charlemagne Preschool Resource Centre",
     "care_type": "Day care center",
-    "address": "750 Charlemagne Blvd, Orl\u00e9ans, ON K4A 2V1",
-    "city": "Orl\u00e9ans",
+    "address": "750 Charlemagne Blvd, Orléans, ON K4A 2V1",
+    "city": "Orléans",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -12238,8 +12238,8 @@
   {
     "name": "Avalon YMCA Child Care Centre",
     "care_type": "Day care center",
-    "address": "2080 Portobello Blvd., Orl\u00e9ans, ON K4A 0K5",
-    "city": "Orl\u00e9ans",
+    "address": "2080 Portobello Blvd., Orléans, ON K4A 0K5",
+    "city": "Orléans",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -12280,7 +12280,7 @@
   {
     "name": "Global Child Care Services",
     "care_type": "Child care agency",
-    "address": "1714 Montr\u00e9al Rd, Gloucester, ON K1J 6N5",
+    "address": "1714 Montréal Rd, Gloucester, ON K1J 6N5",
     "city": "Gloucester",
     "province": "Ontario",
     "province_code": "ON",
@@ -12432,10 +12432,10 @@
     "recommended": false
   },
   {
-    "name": "Orl\u00e9ans YMCA Child Care Centre",
+    "name": "Orléans YMCA Child Care Centre",
     "care_type": "Day care center",
-    "address": "265 Centrum Blvd 1st Floor, Orl\u00e9ans, ON K1E 3V8",
-    "city": "Orl\u00e9ans",
+    "address": "265 Centrum Blvd 1st Floor, Orléans, ON K1E 3V8",
+    "city": "Orléans",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -12462,7 +12462,7 @@
   {
     "name": "Enfants de la Colline",
     "care_type": "Day care center",
-    "address": "229 Wellington St Bo\u00eete 904, Ottawa, ON K1A 0A6",
+    "address": "229 Wellington St Boîte 904, Ottawa, ON K1A 0A6",
     "city": "Ottawa",
     "province": "Ontario",
     "province_code": "ON",
@@ -12491,7 +12491,7 @@
     "name": "Phoenix Montessori School",
     "care_type": "Montessori school",
     "address": "2 Station Rd, Etobicoke, ON M8V 2P9",
-    "city": "CA",
+    "city": "Etobicoke",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -12519,7 +12519,7 @@
     "name": "The Mint School: Enriched Bilingual Montessori (formerly Etobicoke Montessori School)",
     "care_type": "Montessori school",
     "address": "4 La Rose Ave, Etobicoke, ON M9P 1A5",
-    "city": "CA",
+    "city": "Etobicoke",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -12827,7 +12827,7 @@
     "name": "Kids & Company Islington",
     "care_type": "Day care center",
     "address": "104 Advance Rd, Etobicoke, ON M8Z 2T7",
-    "city": "CA",
+    "city": "Etobicoke",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -13034,7 +13034,7 @@
     "recommended": true
   },
   {
-    "name": "Alpha\u2019s Discovery Kids Preschool and Daycare",
+    "name": "Alpha’s Discovery Kids Preschool and Daycare",
     "care_type": "Day care center",
     "address": "6435 Erin Mills Pkwy E-02, Mississauga, ON L5N 4H4",
     "city": "Mississauga",
@@ -13104,7 +13104,7 @@
     "recommended": false
   },
   {
-    "name": "Centre \u00c9ducatif \u00c9veil Aux Savoirs",
+    "name": "Centre Éducatif Éveil Aux Savoirs",
     "care_type": "After school program",
     "address": "1910 Broad Hollow Gate, Mississauga, ON L5L 3T4",
     "city": "Mississauga",
@@ -13135,7 +13135,7 @@
     "name": "Mill Valley Child Care Centre",
     "care_type": "Day care center",
     "address": "411 Mill Rd, Etobicoke, ON M9C 1Y9",
-    "city": "CA",
+    "city": "Etobicoke",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -13540,7 +13540,7 @@
   {
     "name": "Region of Peel Child Care Centre, Seridan College, Davis Campus",
     "care_type": "Day care center",
-    "address": "43\u00b039'23. 79\u00b044'08., 9\"N Peel Regional Rd 1, Mississauga, ON",
+    "address": "43°39'23. 79°44'08., 9\"N Peel Regional Rd 1, Mississauga, ON",
     "city": "Mississauga",
     "province": "Ontario",
     "province_code": "ON",
@@ -15204,7 +15204,7 @@
     "recommended": true
   },
   {
-    "name": "The Kangaroo\u2019s Pouch Daycare",
+    "name": "The Kangaroo’s Pouch Daycare",
     "care_type": "Day care center",
     "address": "1410 Kilally Rd, London, ON N5Y 5N7",
     "city": "London",
@@ -15512,7 +15512,7 @@
     "recommended": true
   },
   {
-    "name": "Love n\u2019 Learn Childcare Centre",
+    "name": "Love n’ Learn Childcare Centre",
     "care_type": "Day care center",
     "address": "1 Mintleaf Gate Unit #1-4, Markham, ON L3P 5X4",
     "city": "Markham",
@@ -16705,7 +16705,7 @@
     "name": "Vaughan Road Child Care Centre",
     "care_type": "Child care agency",
     "address": "529 Vaughan Rd, York, ON M6C 2R1",
-    "city": "CA",
+    "city": "York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -16719,7 +16719,7 @@
     "name": "George Harvey Child Care Centre",
     "care_type": "Day care center",
     "address": "1700 Keele St, York, ON M6M 3W5",
-    "city": "CA",
+    "city": "York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -16733,7 +16733,7 @@
     "name": "Silverthorn Early Learning Earth Centre",
     "care_type": "Day care center",
     "address": "York Civic Centre, 2700 Eglinton Ave W, York, ON M6M 1V1",
-    "city": "CA",
+    "city": "York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -16859,7 +16859,7 @@
     "name": "Faywood Boulevard Child Care Program 13",
     "care_type": "Day care center",
     "address": "95 Faywood Blvd, North York, ON M3H 2X5",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -16901,7 +16901,7 @@
     "name": "Casa Del Zotto Child Care Centre",
     "care_type": "Child care agency",
     "address": "3010 Dufferin St, North York, ON M6B 3T5",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -16985,7 +16985,7 @@
     "name": "Romero Bears Child Care Ctr",
     "care_type": "Day care center",
     "address": "99 Humber Blvd S, York, ON M6N 2H4",
-    "city": "CA",
+    "city": "York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -17209,7 +17209,7 @@
     "name": "Macaulay - F.H. Miller Child Care Centre",
     "care_type": "Day care center",
     "address": "300 Caledonia Rd, York, ON M6E 4T5",
-    "city": "CA",
+    "city": "York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -17321,7 +17321,7 @@
     "name": "Happyland Childcare Learning Centre",
     "care_type": "Day care center",
     "address": "225 Gosford Blvd, North York, ON M3N 2Z5",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -17419,7 +17419,7 @@
     "name": "Northview Heights Early Learning Centre",
     "care_type": "Day care center",
     "address": "550 Finch Ave W, North York, ON M2R 1N6",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -17895,7 +17895,7 @@
     "name": "Children's Services Albion Early Learning & Child Care Centre",
     "care_type": "Kindergarten",
     "address": "1545 Albion Rd, Etobicoke, ON M9V 3N2",
-    "city": "CA",
+    "city": "Etobicoke",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -18102,7 +18102,7 @@
     "recommended": true
   },
   {
-    "name": "Professional Home Child care - Daycare in Richmond Hill - \u0414\u043e\u043c\u0430\u0448\u043d\u0438\u0439 \u0414\u0435\u0442\u0441\u043a\u0438\u0439 \u0421\u0430\u0434",
+    "name": "Professional Home Child care - Daycare in Richmond Hill - Домашний Детский Сад",
     "care_type": "Day care center",
     "address": "132 Mill St, Richmond Hill, ON L4C 4A7",
     "city": "Richmond Hill",
@@ -18340,7 +18340,7 @@
     "recommended": true
   },
   {
-    "name": "Centre \u00c9ducatif Francophone La Colombe",
+    "name": "Centre Éducatif Francophone La Colombe",
     "care_type": "Day care center",
     "address": "213 Waterloo St, Kitchener, ON N2H 3V9",
     "city": "Kitchener",
@@ -18382,7 +18382,7 @@
     "recommended": true
   },
   {
-    "name": "Maura\u2019s Home Daycare",
+    "name": "Maura’s Home Daycare",
     "care_type": "Day care center",
     "address": "531 Goldenrod Ln, Kitchener, ON N2R 0L7",
     "city": "Kitchener",
@@ -18746,7 +18746,7 @@
     "recommended": false
   },
   {
-    "name": "Centre \u00c9ducatif Village d'\u00c9lisabeth",
+    "name": "Centre Éducatif Village d'Élisabeth",
     "care_type": "Day care center",
     "address": "280 Glenridge Dr, Waterloo, ON N2J 4H8",
     "city": "Waterloo",
@@ -19950,9 +19950,9 @@
     "recommended": false
   },
   {
-    "name": "Le Carrefour francophone- site Bor\u00e9al Des Tout-Petits- CGS Licensed Child Care- Garderie",
+    "name": "Le Carrefour francophone- site Boréal Des Tout-Petits- CGS Licensed Child Care- Garderie",
     "care_type": "Day care center",
-    "address": "Coll\u00e8ge Bor\u00e9al, 21 Lasalle Blvd, Greater Sudbury, ON P3A 6B1",
+    "address": "Collège Boréal, 21 Lasalle Blvd, Greater Sudbury, ON P3A 6B1",
     "city": "Greater Sudbury",
     "province": "Ontario",
     "province_code": "ON",
@@ -21098,7 +21098,7 @@
     "recommended": true
   },
   {
-    "name": "Demarkus\u2019 humble abode",
+    "name": "Demarkus’ humble abode",
     "care_type": "Preschool",
     "address": "148 Everglade Crescent, Kitchener, ON N2E 3Y5",
     "city": "Kitchener",
@@ -23537,7 +23537,7 @@
     "name": "Cambridge Leaf Montessori Daycare",
     "care_type": "Day care center",
     "address": "3875 McNicoll Ave, Scarborough, ON M1V 5B3",
-    "city": "CA",
+    "city": "Scarborough",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -23565,7 +23565,7 @@
     "name": "Denton Place Centre for Early Learning",
     "care_type": "Day care center",
     "address": "30 Denton Ave, Scarborough, ON M1L 4P2",
-    "city": "CA",
+    "city": "Scarborough",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -23887,7 +23887,7 @@
     "name": "Children's Land Learning Centre",
     "care_type": "Day care center",
     "address": "297 Old Kingston Rd, Scarborough, ON M1C 1B4",
-    "city": "CA",
+    "city": "Scarborough",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -24895,7 +24895,7 @@
     "name": "Kids French School",
     "care_type": "Preschool",
     "address": "2738 Dundas St W Suite 100, Old Toronto, ON M6P 1Y3",
-    "city": "CA",
+    "city": "Toronto",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -25046,7 +25046,7 @@
     "recommended": true
   },
   {
-    "name": "L'\u00e9cole Francojeunesse School - Kindergarten Pavilion",
+    "name": "L'école Francojeunesse School - Kindergarten Pavilion",
     "care_type": "Kindergarten",
     "address": "339 Rue Wilbrod St, Ottawa, ON K1N 6M4",
     "city": "Ottawa",
@@ -26474,7 +26474,7 @@
     "recommended": false
   },
   {
-    "name": "La Bo\u00eete \u00e0 soleil L'H\u00e9ritage",
+    "name": "La Boîte à soleil L'Héritage",
     "care_type": "Day care center",
     "address": "35 Prince Charles Dr, St. Catharines, ON L2N 3Y8",
     "city": "St. Catharines",
@@ -26586,7 +26586,7 @@
     "recommended": false
   },
   {
-    "name": "La Bo\u00eete \u00e0 soleil Sainte-Marguerite-Bourgeoys",
+    "name": "La Boîte à soleil Sainte-Marguerite-Bourgeoys",
     "care_type": "Day care center",
     "address": "12 A Burleigh Hill Dr, St. Catharines, ON L2T 2V5",
     "city": "St. Catharines",
@@ -28336,7 +28336,7 @@
     "recommended": true
   },
   {
-    "name": "Soufri\u00e8re Kid's Development",
+    "name": "Soufrière Kid's Development",
     "care_type": "Child care agency",
     "address": "1801 Harwood Ave N Unit 8, Ajax, ON L1T 0K8",
     "city": "Ajax",
@@ -28563,7 +28563,7 @@
     "name": "RUMO Child Care Services",
     "care_type": "Child care agency",
     "address": "187 Hollywood Ave, North York, ON M2N 3K4",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -28910,7 +28910,7 @@
     "recommended": true
   },
   {
-    "name": "Child Care \u2013 Home Based Child Care Services",
+    "name": "Child Care – Home Based Child Care Services",
     "care_type": "Child care agency",
     "address": "28 Hollywood Ave, North York, ON M2N 6R6",
     "city": "North York",
@@ -28927,7 +28927,7 @@
     "name": "Imagine Arts Academy of Toronto",
     "care_type": "After school program",
     "address": "1170 Sheppard Ave W Unit #14, North York, ON M3K 2A3",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -30842,7 +30842,7 @@
     "recommended": false
   },
   {
-    "name": "La Garderie la Place Ensoleill\u00e9e",
+    "name": "La Garderie la Place Ensoleillée",
     "care_type": "Day care center",
     "address": "124 King St E, North Bay, ON P1B 1P2",
     "city": "North Bay",
@@ -31864,7 +31864,7 @@
     "recommended": true
   },
   {
-    "name": "La Bo\u00eete \u00e0 soleil",
+    "name": "La Boîte à soleil",
     "care_type": "Day care center",
     "address": "674 Tanguay Ave, Welland, ON L3B 6B2",
     "city": "Welland",
@@ -32186,7 +32186,7 @@
     "recommended": false
   },
   {
-    "name": "Centre \u00c9ducatif Rose des Vents",
+    "name": "Centre Éducatif Rose des Vents",
     "care_type": "Day care center",
     "address": "1650 Second St E, Cornwall, ON K6H 2C3",
     "city": "Cornwall",
@@ -32200,7 +32200,7 @@
     "recommended": true
   },
   {
-    "name": "Centre \u00c9ducatif Notre-Dame",
+    "name": "Centre Éducatif Notre-Dame",
     "care_type": "Day care center",
     "address": "420 Fifteenth St W, Cornwall, ON K6J 3K5",
     "city": "Cornwall",
@@ -32214,7 +32214,7 @@
     "recommended": false
   },
   {
-    "name": "Les amis du CERF-Centres \u00e9ducatifs r\u00e9gionaux francophones",
+    "name": "Les amis du CERF-Centres éducatifs régionaux francophones",
     "care_type": "Day care center",
     "address": "1500 Holy Cross Blvd, Cornwall, ON K6H 2X1",
     "city": "Cornwall",
@@ -32298,7 +32298,7 @@
     "recommended": false
   },
   {
-    "name": "Ga'nigo\u0328hi:yo Indigenous Child Care and Family Centre",
+    "name": "Ga'nigǫhi:yo Indigenous Child Care and Family Centre",
     "care_type": "Day care center",
     "address": "30 Christopher Dr, Cambridge, ON N1R 4R4",
     "city": "Cambridge",
@@ -32354,7 +32354,7 @@
     "recommended": true
   },
   {
-    "name": "Christina\u2019s Daycare",
+    "name": "Christina’s Daycare",
     "care_type": "Day care center",
     "address": "542 Starwood Dr, Guelph, ON N1E 0L8",
     "city": "Guelph",
@@ -32410,7 +32410,7 @@
     "recommended": true
   },
   {
-    "name": "Nature\u2019s Nest Preschool & Childcare Centre",
+    "name": "Nature’s Nest Preschool & Childcare Centre",
     "care_type": "Preschool",
     "address": "226 & 228 Camelot St, Thunder Bay, ON P7A 4B1",
     "city": "Thunder Bay",
@@ -33278,7 +33278,7 @@
     "recommended": true
   },
   {
-    "name": "Little Magical Creator\u2019s Daycare Inc.",
+    "name": "Little Magical Creator’s Daycare Inc.",
     "care_type": "Day care center",
     "address": "2 Rogerson St, Clarington, ON L1B 0W4",
     "city": "Clarington",
@@ -34356,7 +34356,7 @@
     "recommended": false
   },
   {
-    "name": "Nae\u2019s Babysitting Services",
+    "name": "Nae’s Babysitting Services",
     "care_type": "Child care agency",
     "address": "77 Amsterdam Crescent, Brampton, ON L6X 2T5",
     "city": "Brampton",
@@ -34457,7 +34457,7 @@
     "name": "Kayver Care Services",
     "care_type": "Child care agency",
     "address": "333 Wilson Ave #600, North York, ON M3H 1T2",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -34482,7 +34482,7 @@
     "recommended": true
   },
   {
-    "name": "Megan\u2019s Babysitting",
+    "name": "Megan’s Babysitting",
     "care_type": "Day care center",
     "address": "W, Hamilton, ON L8K 2N5",
     "city": "Hamilton",
@@ -34695,7 +34695,7 @@
     "name": "Islington Village Child Care Centre",
     "care_type": "Day care center",
     "address": "112 Jutland Rd, Etobicoke, ON M8Z 2H1",
-    "city": "CA",
+    "city": "Etobicoke",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -34723,7 +34723,7 @@
     "name": "Cast For Kids Child Care",
     "care_type": "Day care center",
     "address": "1430 Sheppard Ave W, North York, ON M3M 2W9",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -35056,7 +35056,7 @@
     "recommended": true
   },
   {
-    "name": "Kathy\u2019s Private Home Daycare",
+    "name": "Kathy’s Private Home Daycare",
     "care_type": "Child care agency",
     "address": "Surrey Dr, Oshawa, ON L1G 1H2",
     "city": "Oshawa",
@@ -35476,7 +35476,7 @@
     "recommended": true
   },
   {
-    "name": "Elizabeth\u2019s Childcare",
+    "name": "Elizabeth’s Childcare",
     "care_type": "Day care center",
     "address": "13 Roehampton Ave, St. Catharines, ON L2M 7L1",
     "city": "St. Catharines",
@@ -35812,7 +35812,7 @@
     "recommended": false
   },
   {
-    "name": "Patrick\u2019s daycare",
+    "name": "Patrick’s daycare",
     "care_type": "Day care center",
     "address": "10 Templar Ct, Cambridge, ON N1S 4H1",
     "city": "Cambridge",
@@ -35840,7 +35840,7 @@
     "recommended": true
   },
   {
-    "name": "Lovely\u2019s Licensed Home Daycare",
+    "name": "Lovely’s Licensed Home Daycare",
     "care_type": "Day care center",
     "address": "Kerwood Dr, Cambridge, ON N3C 4E3",
     "city": "Cambridge",
@@ -36610,7 +36610,7 @@
     "recommended": true
   },
   {
-    "name": "Child\u2019s Nest 123 Early Years Learning & Child Care Centre",
+    "name": "Child’s Nest 123 Early Years Learning & Child Care Centre",
     "care_type": "Day care center",
     "address": "123 Cosburn Ave., East York, ON M4K 3V9",
     "city": "East York",
@@ -36652,7 +36652,7 @@
     "recommended": true
   },
   {
-    "name": "Child\u2019s Nest 121 Early Years Learning & Child Care Centre",
+    "name": "Child’s Nest 121 Early Years Learning & Child Care Centre",
     "care_type": "Day care center",
     "address": "121 Cosburn Ave., East York, ON M4J 2L8",
     "city": "East York",
@@ -37956,7 +37956,7 @@
   {
     "name": "Nursery Afry - Campus Richmond Hill",
     "care_type": "Day care center",
-    "address": "Au sein de l'Acad\u00e9mie de la Moraine, 13200 Yonge St, Richmond Hill, ON L4E 2T2",
+    "address": "Au sein de l'Académie de la Moraine, 13200 Yonge St, Richmond Hill, ON L4E 2T2",
     "city": "Richmond Hill",
     "province": "Ontario",
     "province_code": "ON",
@@ -38710,7 +38710,7 @@
     "recommended": false
   },
   {
-    "name": "F4T \u00c9cole Montessori",
+    "name": "F4T École Montessori",
     "care_type": "Montessori school",
     "address": "1367 Altona Rd, Pickering, ON L1V 1M2",
     "city": "Pickering",
@@ -38766,7 +38766,7 @@
     "recommended": false
   },
   {
-    "name": "Way To Grow Daycare \u2013 St. Davids",
+    "name": "Way To Grow Daycare – St. Davids",
     "care_type": "Day care center",
     "address": "1344 York Rd, St. Davids, ON L0S 1P0",
     "city": "St. Davids",
@@ -39133,7 +39133,7 @@
     "name": "Lee Wiggins Childcare Centre",
     "care_type": "Day care center",
     "address": "4700 Keele St 201 First, North York, ON M3J 1P3",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -39147,7 +39147,7 @@
     "name": "Hillside Montessori School",
     "care_type": "Montessori school",
     "address": "76 Anglesey Blvd, Etobicoke, ON M9A 3C1",
-    "city": "CA",
+    "city": "Etobicoke",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -39217,7 +39217,7 @@
     "name": "Blacksmith Childcare Centre",
     "care_type": "Day care center",
     "address": "45 Blacksmith Crescent, North York, ON M3N 1V5",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -39606,7 +39606,7 @@
     "recommended": false
   },
   {
-    "name": "Minor\u2019s this way",
+    "name": "Minor’s this way",
     "care_type": "Kindergarten",
     "address": "21 Peter St, Toronto, ON M5V 0P1",
     "city": "Toronto",
@@ -39903,7 +39903,7 @@
     "name": "EYES CHILDCARE",
     "care_type": "Day care center",
     "address": "095 Daycare Unit Rear side, 3000 Victoria Park Ave, North York, ON M2J 3V4",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -40222,7 +40222,7 @@
     "recommended": false
   },
   {
-    "name": "Sandra\u2019s Twinkling Stars Daycare",
+    "name": "Sandra’s Twinkling Stars Daycare",
     "care_type": "Day care center",
     "address": "Birkshire Dr, Aurora, ON L4G 7S1",
     "city": "Aurora",
@@ -40236,7 +40236,7 @@
     "recommended": false
   },
   {
-    "name": "Centre \u00c9ducatif Les Petits Curieux",
+    "name": "Centre Éducatif Les Petits Curieux",
     "care_type": "Day care center",
     "address": "2350 Woodglade Blvd, Peterborough, ON K9J 2L1",
     "city": "Peterborough",
@@ -40295,7 +40295,7 @@
     "name": "Owen Community Learning Centre",
     "care_type": "Day care center",
     "address": "111 Owen Blvd, North York, ON M2P 1G6",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -40516,7 +40516,7 @@
     "recommended": true
   },
   {
-    "name": "La Bo\u00eete \u00e0 soleil Fitch",
+    "name": "La Boîte à soleil Fitch",
     "care_type": "Day care center",
     "address": "310 Fitch St, Welland, ON L3C 5R4",
     "city": "Welland",
@@ -40544,7 +40544,7 @@
     "recommended": true
   },
   {
-    "name": "Service de garde Les coccinelles-z\u00e9l\u00e9es",
+    "name": "Service de garde Les coccinelles-zélées",
     "care_type": "Day care center",
     "address": "58 Empress Ave, Welland, ON L3B 1K9",
     "city": "Welland",
@@ -40558,7 +40558,7 @@
     "recommended": false
   },
   {
-    "name": "La Bo\u00eete \u00e0 soleil Franco-Niagara",
+    "name": "La Boîte à soleil Franco-Niagara",
     "care_type": "Day care center",
     "address": "670 Tanguay Ave, Welland, ON L3B 4G2",
     "city": "Welland",
@@ -40642,7 +40642,7 @@
     "recommended": true
   },
   {
-    "name": "Milton\u2019s Best After School Program & Summer Camps!",
+    "name": "Milton’s Best After School Program & Summer Camps!",
     "care_type": "After school program",
     "address": "151 Steeles Ave E, Milton, ON L9T 1Y1",
     "city": "Milton",
@@ -40799,7 +40799,7 @@
     "name": "Learning Jungle Buttonwood",
     "care_type": "Day care center",
     "address": "100 Sidney Belsey Crescent, North York, ON M9N 1A7",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -40827,7 +40827,7 @@
     "name": "Northwood Montessori Plus, Toronto - Finch Campus",
     "care_type": "Preschool",
     "address": "1080 Finch Ave E, North York, ON M2J 2X2",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -40897,7 +40897,7 @@
     "name": "Little Giants Childcare Centre_50 Forest Manor",
     "care_type": "Day care center",
     "address": "50 Forest Manor Road Retail Units 3-6, ON M2J 0E3",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -40995,7 +40995,7 @@
     "name": "owned by kendrick",
     "care_type": "Kindergarten",
     "address": "24 Park Ln Cir, North York, ON M3B 1Z7",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -41398,7 +41398,7 @@
     "recommended": true
   },
   {
-    "name": "Saba\u2019s Learning Nest",
+    "name": "Saba’s Learning Nest",
     "care_type": "Day care center",
     "address": "Chee Chee Landing, Milton, ON L9E 1L2",
     "city": "Milton",
@@ -41499,7 +41499,7 @@
     "name": "Nanny & Caregiver Services - Nannies Inc",
     "care_type": "Child care agency",
     "address": "1750 The Queensway Suite 1206, Etobicoke, ON M9C 5H5",
-    "city": "CA",
+    "city": "Etobicoke",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -41513,7 +41513,7 @@
     "name": "Caring Nest Home Daycare - Licensed by Agency",
     "care_type": "Day care center",
     "address": "94 Bexhill Ave, Scarborough, ON M1L 3C1",
-    "city": "CA",
+    "city": "Scarborough",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -41527,7 +41527,7 @@
     "name": "Love and Learn Home Daycare",
     "care_type": "Day care center",
     "address": "49 Frater Ave, East York, ON M4C 2H5",
-    "city": "CA",
+    "city": "East York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -41538,7 +41538,7 @@
     "recommended": true
   },
   {
-    "name": "Ying\u2019s Home Daycare",
+    "name": "Ying’s Home Daycare",
     "care_type": "Child care agency",
     "address": "54 Shangarry Dr, Scarborough, ON M1R 1A6",
     "city": "Scarborough",
@@ -41652,7 +41652,7 @@
   {
     "name": "Les Etoiles Child Care",
     "care_type": "Day care center",
-    "address": "23 Montr\u00e9al Rd, Ottawa, ON K1L 6E8",
+    "address": "23 Montréal Rd, Ottawa, ON K1L 6E8",
     "city": "Ottawa",
     "province": "Ontario",
     "province_code": "ON",
@@ -41694,7 +41694,7 @@
   {
     "name": "Happy Horizons Child Care Centre",
     "care_type": "Day care center",
-    "address": "23 Montr\u00e9al Rd, Ottawa, ON K1L 6E8",
+    "address": "23 Montréal Rd, Ottawa, ON K1L 6E8",
     "city": "Ottawa",
     "province": "Ontario",
     "province_code": "ON",
@@ -41835,7 +41835,7 @@
     "name": "Macaulay - Marlee Child Care Centre",
     "care_type": "Child care agency",
     "address": "145 Marlee Ave, York, ON M6B 3H3",
-    "city": "CA",
+    "city": "York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -41877,7 +41877,7 @@
     "name": "Immaculate Conception Child Care Centre",
     "care_type": "Day care center",
     "address": "23 Comay Rd, North York, ON M6M 2K9",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -42210,7 +42210,7 @@
     "recommended": false
   },
   {
-    "name": "\u200bAmazing Grace Bilingual Montessori Preschool",
+    "name": "​Amazing Grace Bilingual Montessori Preschool",
     "care_type": "Montessori school",
     "address": "114 Anderson Ave, Markham, ON L6E 1A5",
     "city": "Markham",
@@ -42325,7 +42325,7 @@
     "name": "Princess Margaret Nursery School",
     "care_type": "Nursery school",
     "address": "70 Princess Anne Crescent, Etobicoke, ON M9A 2P7",
-    "city": "CA",
+    "city": "Etobicoke",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -42602,7 +42602,7 @@
     "recommended": true
   },
   {
-    "name": "Elaine\u2019s Day Care",
+    "name": "Elaine’s Day Care",
     "care_type": "Day care center",
     "address": "47 Southwoods Cres, Barrie, ON L4N 9P8",
     "city": "Barrie",
@@ -42742,7 +42742,7 @@
     "recommended": false
   },
   {
-    "name": "Way To Grow Daycare \u2013 St. Nicholas",
+    "name": "Way To Grow Daycare – St. Nicholas",
     "care_type": "Day care center",
     "address": "149 Church St, St. Catharines, ON L2R 3E2",
     "city": "St. Catharines",
@@ -42787,7 +42787,7 @@
     "name": "Guildwood Child Care Centre",
     "care_type": "Day care center",
     "address": "3969 Kingston Rd, Scarborough, ON M1J 3H8",
-    "city": "CA",
+    "city": "Scarborough",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -42941,7 +42941,7 @@
     "name": "Toronto Humbercrest YMCA Before and After School Program",
     "care_type": "Child care agency",
     "address": "14 St Marks Rd, York, ON M6S 2H7",
-    "city": "CA",
+    "city": "York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -43109,7 +43109,7 @@
     "name": "Toronto Norseman YMCA Before and After School Program",
     "care_type": "Child care agency",
     "address": "105 Norseman St, Etobicoke, ON M8Z 2R1",
-    "city": "CA",
+    "city": "Etobicoke",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -43137,7 +43137,7 @@
     "name": "Etobicoke Our Lady of Sorrows YMCA Before and After School Program",
     "care_type": "Child care agency",
     "address": "32 Montgomery Rd, Etobicoke, ON M8X 1Z4",
-    "city": "CA",
+    "city": "Etobicoke",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -43165,7 +43165,7 @@
     "name": "Etobicoke Castlebar YMCA Before and After School Program",
     "care_type": "Child care agency",
     "address": "70 Chartwell Rd, Etobicoke, ON M8Z 4G6",
-    "city": "CA",
+    "city": "Etobicoke",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -43179,7 +43179,7 @@
     "name": "North York St. Edwards YMCA Before and After School Program",
     "care_type": "Child care agency",
     "address": "1 Botham Rd, North York, ON M2N 2J6",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -43302,7 +43302,7 @@
     "recommended": true
   },
   {
-    "name": "Les Services \u00c0 L'enfance",
+    "name": "Les Services À L'enfance",
     "care_type": "Day care center",
     "address": "363 Coventry Rd bureau 110, Ottawa, ON K1K 2C5",
     "city": "Ottawa",
@@ -43865,7 +43865,7 @@
     "name": "Etobicoke St. Leo YMCA Before and After School Program",
     "care_type": "Child care agency",
     "address": "3672 Lake Shore Blvd W, Etobicoke, ON M8W 1N6",
-    "city": "CA",
+    "city": "Etobicoke",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -44044,7 +44044,7 @@
     "recommended": false
   },
   {
-    "name": "\u73ba\u60a6\u56fd\u9645\u62a4\u7406\u4f1a\u6240",
+    "name": "玺悦国际护理会所",
     "care_type": "Day care center",
     "address": "9390 Woodbine Ave Unit 303, Markham, ON L6C 0M5",
     "city": "Markham",
@@ -44537,7 +44537,7 @@
     "name": "Etobicoke St. Ambrose YMCA Before and After School Program",
     "care_type": "Child care agency",
     "address": "20 Coules Ct, Etobicoke, ON M8W 2N9",
-    "city": "CA",
+    "city": "Etobicoke",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -44789,7 +44789,7 @@
     "name": "North York St. Timothy YMCA Before and After School Program",
     "care_type": "Child care agency",
     "address": "25 Rochelle Crescent, North York, ON M2J 1Y3",
-    "city": "CA",
+    "city": "North York",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
@@ -44845,7 +44845,7 @@
     "name": "Scarborough Our Lady of Fatima YMCA Before and After School Program",
     "care_type": "Child care agency",
     "address": "3176 St Clair Ave E, Scarborough, ON M1L 1V6",
-    "city": "CA",
+    "city": "Scarborough",
     "province": "Ontario",
     "province_code": "ON",
     "country": "Canada",
