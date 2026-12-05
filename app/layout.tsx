@@ -56,7 +56,7 @@ export default function RootLayout({
         {/* Google tag (gtag.js) */}
         <script
           async
-          src="https://www.googletagmanager.com/gtag/js?id=G-KVJH0KTYGT"
+          src="https://www.googletagmanager.com/gtag/js?id=G-4KWX88X0E4"
         />
         <script
           dangerouslySetInnerHTML={{
@@ -64,7 +64,7 @@ export default function RootLayout({
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-KVJH0KTYGT');
+  gtag('config', 'G-4KWX88X0E4');
 `,
           }}
         />
